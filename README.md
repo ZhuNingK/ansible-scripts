@@ -61,7 +61,7 @@ roles/
 | 组件 | 文件名 | 用途 |
 | --- | --- | --- |
 | OpenSSL | `openssl-1.1.1w.tar.gz` | `install_openssl` 源码安装 |
-| OpenSSH | `openssh-10.0p2.tar.gz` | `install_openssh` 源码安装 |
+| OpenSSH | `openssh-10.5p1.tar.gz` | `install_openssh` 源码安装 |
 
 如果需要执行监控入口，还需额外准备对应 exporter 的归档文件。
 
